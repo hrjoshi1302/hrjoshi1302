@@ -259,38 +259,61 @@ I enjoy turning ideas into working products while continuously growing as a deve
 
 </div>
 
-## 🎵 AudioVerse
+## 🎵 AudioVerse — AI-Powered Music Streaming Platform
 
-An AI-powered full-stack music streaming platform that combines modern music streaming with conversational AI, personalized recommendations, artist tools, and a comprehensive admin dashboard.
+A production-deployed, full-stack music streaming product combining music discovery, intelligent conversational AI, and dedicated artist and administration experiences.
 
 ### Key Features
 
-- AI-powered music assistant using Google Gemini
-- Personalized music recommendation system
-- Global music player with queue management
-- Artist dashboard for music & album management
-- Admin dashboard with analytics and moderation
-- JWT Authentication & Email OTP Verification
-- Playlist, Album & Library Management
-- ImageKit cloud media storage
-- Responsive modern UI with Tailwind CSS
-- Production deployment on Vercel & Render
+- **AI Music Assistant:** Conversational music assistance powered by Google Gemini.
+- **Music Discovery:** Personalized music recommendations and discovery.
+- **Global Music Player:** Persistent playback, queue management, and player controls.
+- **Artist Studio:** Dedicated dashboard for managing songs, albums, and artist content.
+- **Admin Dashboard:** Platform analytics, content moderation, and management.
+- **Authentication:** JWT-based authentication, HTTP-only cookies, and email OTP verification.
+- **Music Library:** Playlist, album, and personal library management.
+- **Cloud Media Management:** ImageKit integration for media storage and delivery.
+- **Production Deployment:** Live application with separate frontend and backend deployments.
 
-**Tech Stack:** React • Node.js • Express.js • MongoDB • Google Gemini • ImageKit • Tailwind CSS
+**Tech Stack:** React • Node.js • Express.js • MongoDB • Mongoose • Google Gemini • TanStack Query • ImageKit • Tailwind CSS
+
+**Live:** [audioverse.fun](https://www.audioverse.fun)
 
 ---
 
-## 🌾 Assured Contract Farming for Stable Market Access
+## 🔮 Karaka AI — Intelligent Vedic Astrology Platform
 
-A technology-driven agricultural platform connecting farmers and buyers through transparent and secure contract farming.
+An AI-powered Vedic Jyotish platform in development, designed to make traditional astrological knowledge more accessible through structured chart analysis, classical references, and intelligent AI reasoning.
+
+### Key Features & Product Vision
+
+- **Kundali Analysis:** Personalized birth-chart interpretation.
+- **Dasha & Transit Analysis:** Understanding planetary periods and transits.
+- **AI-Powered Insights:** Context-aware astrological interpretations.
+- **Classical Jyotish Knowledge:** Grounded in curated traditional astrological literature.
+- **RAG Architecture:** Retrieval-Augmented Generation for knowledge-grounded responses.
+- **Explainable Reasoning:** Combining structured astrological calculations, classical principles, and AI-generated interpretations.
+- **Jyotish Knowledge Library:** Educational access to traditional Vedic astrology concepts.
+
+**Marketing Website:** Built with Next.js, TypeScript, Tailwind CSS, and GSAP.
+
+**Product Direction:** Python • LLMs • RAG • Vector Databases • Embeddings • Semantic Search
+
+**Status:** Marketing website deployed; AI product in development.
+
+---
+
+## 🌾 Assured Contract Farming — Agricultural Marketplace
+
+A technology-driven agricultural platform designed to connect farmers and buyers through transparent contract farming and improved market accessibility.
 
 ### Key Features
 
-- Contract farming agreements
-- Real-time market price tracking
-- Agricultural news updates
-- Buyer & farmer interaction system
-- Multi-page UI flow
+- Contract farming agreement management.
+- Agricultural market price tracking.
+- Agricultural news and updates.
+- Buyer and farmer interaction system.
+- Multi-page responsive user interface.
 
 **Tech Stack:** HTML • CSS • JavaScript
 
