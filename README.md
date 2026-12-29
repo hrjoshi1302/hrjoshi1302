@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&section=header&text=Himal%20Joshi&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20|%20MERN%20Stack%20|%20Flutter%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&section=header&text=Himal%20Joshi&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20|%20MERN%20Stack%20|%20Next.js%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&width=850&lines=🚀+Computer+Engineering+Student;💻+Full-Stack+Developer;⚛️+MERN+Stack+%7C+Flutter+Developer;🧠+Building+Real-World+Applications;🌱+Always+Learning+New+Technologies)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&width=850&lines=🚀+Computer+Engineering+Student;💻+Full-Stack+Developer;⚛️+MERN+Stack+%7C+Next.js+Developer;🧠+Building+Real-World+Applications;🌱+Always+Learning+New+Technologies)](https://git.io/typing-svg)
 
 <br/>
 
@@ -47,34 +47,17 @@ Hey, I'm Himal 👋
 
 I'm a Computer Engineering student and aspiring software developer focused on building real-world applications.
 
-I work with technologies like the MERN stack and Flutter, and I enjoy creating projects that solve practical problems — not just for learning, but for real impact.
+I work with technologies like the MERN stack and Next.js, and I enjoy creating projects that solve practical problems — not just for learning, but for real impact.
 
 Currently, I'm improving my skills in:
 
 - Full Stack Development
 - Data Structures & Algorithms
 - Backend Architecture
-- Flutter App Development
+- Next.js and TypeScript
+- Cloud Deployment and Web Development
 
 I enjoy turning ideas into working products while continuously growing as a developer.
-
----
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-# 🌐 Socials
-
-</div>
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/himaljoshi)
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:himalr.joshi2103@gmail.com)
-
-</div>
 
 ---
 
@@ -92,6 +75,7 @@ I enjoy turning ideas into working products while continuously growing as a deve
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 
 <br/>
 
@@ -101,12 +85,14 @@ I enjoy turning ideas into working products while continuously growing as a deve
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![React%20Router](https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Framer%20Motion](https://img.shields.io/badge/Framer%20Motion-000000?style=for-the-badge&logo=framer&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
 ![shadcn/ui](https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 ![Radix%20UI](https://img.shields.io/badge/Radix%20UI-161618?style=for-the-badge&logo=radix-ui&logoColor=white)
 ![Lucide](https://img.shields.io/badge/Lucide-F56565?style=for-the-badge&logo=lucide&logoColor=white)
@@ -155,6 +141,7 @@ I enjoy turning ideas into working products while continuously growing as a deve
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![MongoDB%20Atlas](https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 <br/>
 
@@ -175,6 +162,7 @@ I enjoy turning ideas into working products while continuously growing as a deve
 ![React%20Context%20API](https://img.shields.io/badge/React%20Context%20API-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Custom%20Hooks](https://img.shields.io/badge/Custom%20Hooks-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Global%20State%20Management](https://img.shields.io/badge/Global%20State%20Management-764ABC?style=for-the-badge)
+![TanStack%20Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
 
 <br/>
 
@@ -201,6 +189,7 @@ I enjoy turning ideas into working products while continuously growing as a deve
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
 
 <br/>
 
@@ -218,6 +207,7 @@ I enjoy turning ideas into working products while continuously growing as a deve
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Google%20Search%20Console](https://img.shields.io/badge/Google%20Search%20Console-458CF5?style=for-the-badge&logo=google-search-console&logoColor=white)
 
 <br/>
 
@@ -245,11 +235,9 @@ I enjoy turning ideas into working products while continuously growing as a deve
 ![File%20Storage%20Systems](https://img.shields.io/badge/File%20Storage%20Systems-6D4C41?style=for-the-badge)
 ![Analytics%20Tracking](https://img.shields.io/badge/Analytics%20Tracking-00897B?style=for-the-badge)
 
-<br/>
-
 </div>
 
-
+---
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -281,6 +269,28 @@ A production-deployed, full-stack music streaming product combining music discov
 
 ---
 
+## 🌐 Jay Shree Mahakal Packaging — Business Website
+
+A production-ready business website developed for a packaging machinery and spare parts business, providing product catalogues, service information, and direct customer inquiries.
+
+### Key Features
+
+- **Product Catalogue:** Showcases packaging machines and spare parts with dedicated product pages.
+- **Spare Parts Catalogue:** Organised spare parts with category-based browsing and product details.
+- **WhatsApp Integration:** Enables customers to send product inquiries directly through WhatsApp.
+- **Multilingual Interface:** Supports English, Hindi, and Gujarati.
+- **Location Integration:** Interactive business location map using Leaflet and OpenStreetMap.
+- **Responsive Design:** Optimised layouts for desktop, tablet, and mobile devices.
+- **Technical SEO:** Implemented sitemap, robots.txt, and Google Search Console integration.
+- **Cloud Deployment:** Configured Cloudflare Pages, custom domain, DNS, SSL, and HTTPS redirection.
+- **Performance:** Achieved Lighthouse scores of 100 Performance, 100 Best Practices, and 100 SEO.
+
+**Tech Stack:** Next.js • TypeScript • Tailwind CSS • Leaflet • OpenStreetMap • Cloudflare Pages • Google Search Console
+
+**Live:** [mahakalpackaging.com](https://mahakalpackaging.com)
+
+---
+
 ## 🔮 Karaka AI — Intelligent Vedic Astrology Platform
 
 An AI-powered Vedic Jyotish platform in development, designed to make traditional astrological knowledge more accessible through structured chart analysis, classical references, and intelligent AI reasoning.
@@ -301,6 +311,8 @@ An AI-powered Vedic Jyotish platform in development, designed to make traditiona
 
 **Status:** Marketing website deployed; AI product in development.
 
+**Marketing Website:** [karaka-marketing.vercel.app](https://karaka-marketing.vercel.app/)
+
 ---
 
 ## 🌾 Assured Contract Farming — Agricultural Marketplace
@@ -317,7 +329,9 @@ A technology-driven agricultural platform designed to connect farmers and buyers
 
 **Tech Stack:** HTML • CSS • JavaScript
 
+**Achievement:** Secured 9th position in the internal college round of Smart India Hackathon 2024 as Co-Team Leader.
 
+---
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -340,11 +354,7 @@ A technology-driven agricultural platform designed to connect farmers and buyers
 
 </div>
 
-
-
 ![](https://github-readme-activity-graph.vercel.app/graph?username=hrjoshi1302&theme=github-dark&hide_border=true&area=true&custom_title=Contribution%20Graph)
-
-
 
 ---
 
@@ -379,12 +389,12 @@ A technology-driven agricultural platform designed to connect farmers and buyers
 
 # ✍️ Random Dev Quote
 
-
-
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=radical)
 
 ---
+
 </div>
+
 <div align="center">
 
 ### 🚀 Building projects that solve real-world problems.
@@ -392,7 +402,6 @@ A technology-driven agricultural platform designed to connect farmers and buyers
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
 
 </div>
-
 
 
 
